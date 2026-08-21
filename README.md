@@ -3,7 +3,7 @@
 **Autora:** Rebeca Losada Ventureira  
 **Universidad de Valladolid (UVa)**
 
-Este repositorio contiene las prácticas realizadas por **Rebeca Losada Ventureira** como parte de las asignaturas:
+Este repositorio contiene las prácticas realizadas en el lenguaje de ensamblador MIPS por **Rebeca Losada Ventureira** como parte de las asignaturas:
 
 - **Fundamentos de Computadoras**
 - **Arquitectura y Organización de Computadores**
